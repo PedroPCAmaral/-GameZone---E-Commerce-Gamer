@@ -9,7 +9,7 @@ E-commerce gamer responsivo desenvolvido em HTML5, CSS3, Bootstrap 5, JavaScript
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
 
-Projeto desenvolvido para a avaliação da Unidade Curricular **Codificação para Front-End** (`cod_front_end_t04df`) do **SENAI**. 
+
 
 O sistema consiste na interface de um e-commerce voltado ao público gamer, implementando layout responsivo, elementos multimídia, estilização personalizada no formato *Neon Gamer* e interatividade dinâmica com JavaScript e jQuery.
 
