@@ -71,18 +71,3 @@ Abra o arquivo index.html em qualquer navegador web.
 
 👨‍💻 Autor
 Estudante: Pedro Paulo Costa do Amaral
-
-Curso: Codificação para Front-End — SENAI
-
-Data de Entrega: Agosto / 2026
-
-
----
-
-### ⚠️ Passo final antes de postar no AVA:
-1. Suba este `README.md` junto com as suas pastas no GitHub.
-2. Certifique-se de que o repositório está **PÚBLICO**.
-3. Copie o link principal do repositório e envie no seu AVA!
-├── js/
-│   └── script.js       # Scripts de interatividade (JS / jQuery)
-└── README.md           # Documentação do repositório
