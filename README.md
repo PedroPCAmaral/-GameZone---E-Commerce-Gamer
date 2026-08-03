@@ -1,5 +1,5 @@
 # -GameZone---E-Commerce-Gamer
-E-commerce gamer responsivo desenvolvido em HTML5, CSS3, Bootstrap 5, JavaScript e jQuery para a avaliação da UC Codificação para Front-End 
+E-commerce gamer responsivo desenvolvido em HTML5, CSS3, Bootstrap 5, JavaScript e jQuery - Codificação para Front-End 
 
 # 🎮 GameZone - E-Commerce Gamer (Front-End)
 
@@ -70,4 +70,4 @@ cd gamezone-frontend
 Abra o arquivo index.html em qualquer navegador web.
 
 👨‍💻 Autor
-Estudante: Pedro Paulo Costa do Amaral
+Pedro Paulo Costa do Amaral
